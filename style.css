@@ -1205,7 +1205,7 @@ SECTION LABEL
 AVAILABLE MATERIAL
 ==============================*/
 .available-section {
-    background: #0d0d0d;
+    background: black;
     color: white;
     padding: 80px 20px;
     text-align: center;
@@ -1220,7 +1220,7 @@ AVAILABLE MATERIAL
     .available-content h1,
     .available-content h2,
     .available-content h3 {
-        color:whitesmoke;
+        color:white;
     }
 
 .available-text {
