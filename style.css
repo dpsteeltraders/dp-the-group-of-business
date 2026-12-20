@@ -1352,7 +1352,7 @@ AVAILABLE MATERIAL
 }
 
 .size-card {
-    background: white;
+    background: black;
     padding: 25px;
     border-radius: 12px;
     font-size: 24px;
@@ -1365,5 +1365,5 @@ AVAILABLE MATERIAL
     .size-card:hover {
         transform: translateY(-8px);
         background: #d4a017;
-        color: white;
+        color: orange;
     }
