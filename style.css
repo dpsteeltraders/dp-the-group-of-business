@@ -955,6 +955,7 @@ SECTION LABEL
     }
 
 
+
 /* CONTACT */
 
 .footer-contact {
@@ -1204,8 +1205,8 @@ SECTION LABEL
 AVAILABLE MATERIAL
 ==============================*/
 .available-section {
-    background: #f8f8f8;
-    color: #111;
+    background: #0d0d0d;
+    color: white;
     padding: 80px 20px;
     text-align: center;
 }
@@ -1219,7 +1220,7 @@ AVAILABLE MATERIAL
     .available-content h1,
     .available-content h2,
     .available-content h3 {
-        color: #111;
+        color:white;
     }
 
 .available-text {
