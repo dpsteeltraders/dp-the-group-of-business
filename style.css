@@ -476,8 +476,13 @@ nav {
    PRODUCTS
 ===================================================== */
 
-.products-section {
-    background: #080808;
+.products {
+    background: #0d0d0d;
+}
+
+.product-card {
+    background: #fff;
+    color: #000;
 }
 
 .products-grid {
