@@ -1312,12 +1312,12 @@ SECTION LABEL
         font-size: 15px;
     }
 }
-/*==============================
+ /*==============================
 AVAILABLE MATERIAL
 ==============================*/
-
 .available-section {
     background: #f8f8f8;
+    color: #111;
     padding: 80px 20px;
     text-align: center;
 }
@@ -1328,10 +1328,19 @@ AVAILABLE MATERIAL
     text-align: center;
 }
 
-.available-content {
-    max-width: 900px;
-    margin: auto;
+    .available-content h1,
+    .available-content h2,
+    .available-content h3 {
+        color: #111;
+    }
+
+.available-text {
+    max-width: 700px;
+    margin: 30px auto;
+    font-size: 20px;
+    line-height: 35px;
     text-align: center;
+    color: #333;
 }
 
 .size-grid {
@@ -1358,56 +1367,3 @@ AVAILABLE MATERIAL
         background: #d4a017;
         color: white;
     }
-
-.available-text {
-    max-width: 700px;
-    margin: 30px auto;
-    font-size: 20px;
-    line-height: 35px;
-    text-align: center;
-}
-
-.available-buttons {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    margin-top: 35px;
-    flex-wrap: wrap;
-}
-.product-card button {
-    margin-top: 20px;
-    background: #d4a017;
-    color: white;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 16px;
-    transition: .3s;
-}
-
-    .product-card button:hover {
-        background: black;
-    }
-.contact-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
-    gap: 30px;
-}
-@media(max-width:768px) {
-
-    .size-grid {
-        display: grid;
-        grid-template-columns: repeat(3,150px);
-        justify-content: center;
-        gap: 20px;
-        margin: 40px 0;
-    }
-
-    .available-content {
-        max-width: 900px;
-        margin: auto;
-        text-align: center;
-    }
-}
