@@ -33,8 +33,6 @@ button {
     color: #ffffff;
 }
 
-
-
 /* =====================================================
    NAVBAR
 ===================================================== */
@@ -52,7 +50,6 @@ button {
     border-bottom: 1px solid #292929;
     backdrop-filter: blur(12px);
 }
-
 .brand {
     display: flex;
     align-items: center;
@@ -113,8 +110,6 @@ nav {
         background: #ffffff;
         color: #111;
     }
-
-
 
 /* =====================================================
    HERO
@@ -212,8 +207,6 @@ nav {
         color: #ff7200;
     }
 
-
-
 /* =====================================================
    TRUST BAR
 ===================================================== */
@@ -252,8 +245,6 @@ nav {
         font-size: 10px;
         margin-top: 2px;
     }
-
-
 
 /* =====================================================
    COMMON SECTIONS
@@ -294,8 +285,6 @@ nav {
     color: #999;
 }
 
-
-
 /* =====================================================
    ABOUT
 ===================================================== */
@@ -303,7 +292,6 @@ nav {
 .about-section {
     background: #0b0b0b;
 }
-
 
 /* ABOUT MAIN CONTAINER */
 
@@ -316,7 +304,6 @@ nav {
     align-items: center;
 }
 
-
 /* LEFT SIDE */
 
 .about-visual {
@@ -328,7 +315,6 @@ nav {
     border: 1px solid #333;
     box-shadow: inset 0 0 70px rgba(255, 114, 0, 0.05);
 }
-
 
 /* DP LOGO BOX */
 
@@ -343,7 +329,6 @@ nav {
     box-shadow: 0 0 40px rgba(255, 114, 0, 0.12);
     background: #0d0d0d;
 }
-
 
     .metal-logo strong {
         font-size: 110px;
@@ -360,13 +345,11 @@ nav {
         text-align: center;
     }
 
-
     .metal-logo small {
         color: #999;
         margin-top: 6px;
         letter-spacing: 2px;
     }
-
 
 /* RIGHT SIDE CONTENT */
 
@@ -374,13 +357,11 @@ nav {
     max-width: 650px;
 }
 
-
     .about-content h3 {
         font-size: 34px;
         color: #fff;
         margin-bottom: 25px;
     }
-
 
     .about-content p {
         color: #b5b5b5;
@@ -389,11 +370,9 @@ nav {
         margin-bottom: 18px;
     }
 
-
     .about-content strong {
         color: #fff;
     }
-
 
 /* ABOUT POINTS */
 
@@ -404,7 +383,6 @@ nav {
     gap: 12px;
 }
 
-
     .about-points div {
         padding: 13px 16px;
         background: #111;
@@ -413,7 +391,6 @@ nav {
         font-size: 14px;
         transition: 0.3s;
     }
-
 
         .about-points div:hover {
             border-color: #ff7200;
@@ -437,7 +414,6 @@ nav {
         gap: 35px;
         padding: 0 20px;
     }
-
 
     .about-visual {
         min-height: 330px;
@@ -469,8 +445,6 @@ nav {
         grid-template-columns: 1fr;
     }
 }
-
-
 
 /* =====================================================
    PRODUCTS
@@ -532,6 +506,7 @@ nav {
 .product-card h3 {
     font-size: 21px;
     margin-bottom: 8px;
+    color: white;
 }
 
 .product-card p {
@@ -556,8 +531,6 @@ nav {
         color: #fff;
     }
 
-
-
 /* =====================================================
 SECTION LABEL
 ===================================================== */
@@ -568,8 +541,6 @@ SECTION LABEL
     font-size: 12px;
     font-weight: 800;
 }
-
-
 /* =====================================================
    PROCESS
 ===================================================== */
@@ -611,9 +582,6 @@ SECTION LABEL
     color: #888;
     font-size: 13px;
 }
-
-
-
 /* =====================================================
    WHY US
 ===================================================== */
@@ -650,9 +618,6 @@ SECTION LABEL
         color: #888;
         font-size: 13px;
     }
-
-
-
 /* =====================================================
    CTA
 ===================================================== */
@@ -689,8 +654,6 @@ SECTION LABEL
     justify-content: center;
     gap: 15px;
 }
-
-
 
 /* =====================================================
    CONTACT
@@ -731,10 +694,6 @@ SECTION LABEL
 .contact-card p {
     color: #999;
 }
-
-
-
-
 
 /* =====================================================
    ENQUIRY MODAL
@@ -815,9 +774,6 @@ SECTION LABEL
     font-weight: 800;
     cursor: pointer;
 }
-
-
-
 /* =====================================================
    MOBILE
 ===================================================== */
@@ -997,74 +953,6 @@ SECTION LABEL
         align-items: center;
         gap: 6px;
     }
-
-/* =====================================================
-   FOOTER
-===================================================== */
-
-.footer {
-    background: #080808;
-    border-top: 1px solid #292929;
-    margin-top: 60px;
-}
-
-.footer-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 55px 30px 40px;
-    display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr;
-    gap: 60px;
-}
-
-
-/* FOOTER BRAND */
-
-.footer-brand h2 {
-    color: #fff;
-    font-size: 24px;
-    margin-bottom: 8px;
-}
-
-.footer-brand p {
-    color: #ff7200;
-    margin-bottom: 15px;
-}
-
-.footer-brand span {
-    color: #999;
-    line-height: 1.7;
-    font-size: 14px;
-}
-
-
-/* FOOTER HEADINGS */
-
-.footer-links h3,
-.footer-contact h3 {
-    color: #fff;
-    font-size: 18px;
-    margin-bottom: 20px;
-}
-
-
-/* FOOTER LINKS */
-
-.footer-links {
-    display: flex;
-    flex-direction: column;
-}
-
-    .footer-links a {
-        color: #999;
-        text-decoration: none;
-        margin-bottom: 12px;
-        transition: 0.3s;
-    }
-
-        .footer-links a:hover {
-            color: #ff7200;
-        }
 
 
 /* CONTACT */
